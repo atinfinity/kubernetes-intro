@@ -1,0 +1,91 @@
+[project]
+site_name = "Docker経験者のためのKubernetes入門"
+site_description = "Docker を知っている人向けの、演習付き Kubernetes 入門"
+site_author = "atinfinity"
+site_url = "https://atinfinity.github.io/kubernetes-intro/"
+repo_url = "https://github.com/atinfinity/kubernetes-intro"
+repo_name = "atinfinity/kubernetes-intro"
+edit_uri = "edit/main/docs/"
+copyright = "Copyright &copy; 2026 atinfinity"
+nav = [
+  { "はじめに" = "index.md" },
+  { "基礎" = [
+    "why-kubernetes.md",
+    "architecture.md",
+  ] },
+  { "ハンズオン" = [
+    "setup.md",
+    "pod.md",
+    "deployment.md",
+    "service.md",
+    "configmap-secret.md",
+    "practices.md",
+    "final-exercise.md",
+  ] },
+  { "リファレンス" = [
+    "docker-mapping.md",
+    "glossary.md",
+    "cheatsheet.md",
+  ] },
+]
+
+[project.theme]
+language = "ja"
+features = [
+  "content.action.edit",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "ライトモードに切り替え"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "ダークモードに切り替え"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "システム設定に合わせる"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences = {}
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}
